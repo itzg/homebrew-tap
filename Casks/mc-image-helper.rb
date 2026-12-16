@@ -1,13 +1,13 @@
 cask "mc-image-helper" do
-  version "1.82.0"
-  sha256 "12708995e95fc19b8ce2cca23cad245ac47cfc9939db265566b3b0a977c1a7b9"
+  version "1.82.1"
+  sha256 "ea77edd5550987c8e1e9cc2b34f06b1405b5929121b7ae94966b88f97a66c874"
 
-  url "https://github.com/itzg/mc-image-helper/releases/download/1.82.0/mc-image-helper-1.82.0.tgz"
+  url "https://github.com/itzg/mc-image-helper/releases/download/1.82.1/mc-image-helper-1.82.1.tgz"
   name "mc-image-helper"
   desc "This tool does the complicated bits for itzg/minecraft-server"
   homepage "https://github.com/itzg/mc-image-helper"
 
   depends_on formula: "java"
 
-  binary "mc-image-helper-1.82.0/bin/mc-image-helper"
+  binary "mc-image-helper-1.82.1/bin/mc-image-helper"
 end
